@@ -1,0 +1,2 @@
+node_modules/
+# intentionally not including the .env file in order to test the app
